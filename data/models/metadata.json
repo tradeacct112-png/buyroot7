@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.5348837209302325,
+  "training_samples": 400,
+  "model_type": "RandomForest",
+  "is_trained": true,
+  "root_model_trained": true,
+  "combination_model_trained": true,
+  "saved_at": "2025-10-27T23:43:07.164141",
+  "version": "1.0"
+}
